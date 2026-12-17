@@ -4,19 +4,19 @@
     "url": "https://dashboard.weweb.io/",
     "icon": "https://status.weweb.io/weweb-logo-icon-white.svg",
     "slug": "we-web-dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 304,
-    "timeDay": 224,
-    "timeWeek": 908,
-    "timeMonth": 452,
+    "timeDay": 215,
+    "timeWeek": 843,
+    "timeMonth": 444,
     "timeYear": 291,
     "dailyMinutesDown": {
-      "2026-12-17": 0
+      "2026-12-17": 5
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://editor.weweb.io/",
     "icon": "https://status.weweb.io/weweb-logo-icon-white.svg",
     "slug": "we-web-editor",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 350,
-    "timeDay": 416,
-    "timeWeek": 232,
-    "timeMonth": 314,
+    "timeDay": 408,
+    "timeWeek": 247,
+    "timeMonth": 317,
     "timeYear": 350,
     "dailyMinutesDown": {
-      "2026-12-17": 0
+      "2026-12-17": 5
     }
   },
   {
